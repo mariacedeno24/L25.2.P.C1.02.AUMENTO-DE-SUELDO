@@ -1,0 +1,18 @@
+
+body{
+    font-family: "time new roman";
+    background: linear-gradient(to bottom, #b90404, #000000);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    text-align: center;
+}
+h1{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+input[type="text"]{
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+}
